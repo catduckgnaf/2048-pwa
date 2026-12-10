@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+test
+docs
+unraid
+scripts
+*.md
+Dockerfile
+.dockerignore
+package*.json

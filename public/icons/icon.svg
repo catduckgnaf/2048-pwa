@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>2048</title>
+  <rect width="512" height="512" rx="112" fill="#3d7ea6"/>
+  <rect x="56" y="56" width="400" height="400" rx="56" fill="#2f6a8e"/>
+  <rect x="84" y="84" width="344" height="344" rx="40" fill="#f3e9d8"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Arial Rounded MT Bold, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="150" fill="#3a2f26" letter-spacing="-4">2048</text>
+  <rect x="124" y="338" width="264" height="14" rx="7" fill="#e76f51"/>
+</svg>

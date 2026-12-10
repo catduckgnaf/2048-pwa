@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>2048 maskable</title>
+  <!-- Full bleed background; the artwork stays inside the central 80% safe zone. -->
+  <rect width="512" height="512" fill="#3d7ea6"/>
+  <rect x="96" y="96" width="320" height="320" rx="44" fill="#f3e9d8"/>
+  <text x="256" y="289" text-anchor="middle" font-family="Arial Rounded MT Bold, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="120" fill="#3a2f26" letter-spacing="-3">2048</text>
+  <rect x="140" y="321" width="232" height="12" rx="6" fill="#e76f51"/>
+</svg>
