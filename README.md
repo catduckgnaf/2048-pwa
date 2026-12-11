@@ -1,5 +1,9 @@
 # 2048 PWA
 
+**[Play it: https://2048.catduck.net](https://2048.catduck.net)**
+
+It works offline once installed. On an iPad, open it in Safari, tap Share, then Add to Home Screen.
+
 A small, private 2048 puzzle that installs on an iPad (or any phone or computer) and plays fully offline.
 
 - No ads, no tracking, no accounts.
@@ -12,6 +16,16 @@ A small, private 2048 puzzle that installs on an iPad (or any phone or computer)
 | ![Light mode](docs/screenshots/light.png) | ![Dark mode](docs/screenshots/dark.png) | ![Win message in dark mode](docs/screenshots/win-dark.png) |
 
 Screenshots are produced by the headless browser tests in this repo (`npm run screenshots`).
+
+## Why this exists
+
+I built this so my young daughter can play 2048 on her iPad with no ads, no tracking, no in-app purchases, and no undo button. Most free 2048 apps are full of ads and pop-ups, and I did not want her to have to tap past any of that just to play a puzzle.
+
+It is a PWA, so it installs straight from the browser, works offline, and does not need an App Store account. The high score and the light and dark mode are there because she likes them.
+
+It is MIT licensed, so anyone can use it, host it, or change it. It is a clean rewrite, with credit to the original 2048 by Gabriele Cirulli and the PWA fork by Chris Love.
+
+- catduck
 
 ## How to play
 
@@ -42,9 +56,15 @@ So when self hosting, put the container behind a reverse proxy with a real TLS c
 
 Any reverse proxy that serves valid HTTPS works. The app uses only relative URLs, so it also works under a sub path such as `https://example.com/games/2048/`.
 
+## Hosting
+
+The public copy at https://2048.catduck.net is hosted as a static site on the Cloudflare Pages free plan. It is just the files in `public/`; there is no server code.
+
+The Docker image below is for self hosting, if you would rather run your own copy.
+
 ## Run with Docker
 
-The image is a tiny nginx on Alpine serving the static files on port 80. It is published for `linux/amd64` and `linux/arm64`.
+The image is for self hosting. It is a tiny nginx on Alpine serving the static files on port 80. It is published for `linux/amd64` and `linux/arm64`.
 
 ```sh
 docker run -d --name 2048-pwa --restart unless-stopped \
